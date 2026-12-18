@@ -129,7 +129,7 @@ export const hunterData: readonly HunterDatum[] = [
       },
       tertiary: {
         name: { ja: "揺魄", en: "Wavering\nSoul" },
-        coolTime: { firstStageSeconds: 15 },
+        coolTime: { firstStageSeconds: 14 },
       },
     },
   },
@@ -208,15 +208,11 @@ export const hunterData: readonly HunterDatum[] = [
     },
     skills: {
       primary: {
-        name: { ja: "怨霊消滅", en: "Dispel\nSouls" },
+        name: { ja: "怨霊消滅", en: "pull fire" },
         coolTime: { firstStageSeconds: 13 },
       },
       secondary: {
-        name: { ja: "怨霊の\n巡回", en: "Resentful\nSouls\nrevolving" },
-        coolTime: { firstStageSeconds: 30 },
-      },
-      tertiary: {
-        name: { ja: "安息の道", en: "Restful\nRoad" },
+        name: { ja: "安息の道", en: "Speed road" },
         coolTime: { firstStageSeconds: 18 },
       },
     },
@@ -439,7 +435,7 @@ export const hunterData: readonly HunterDatum[] = [
     },
     skills: {
       primary: {
-        name: { ja: "風域", en: "Tempest" },
+        name: { ja: "風域", en: "Suck" },
         coolTime: { firstStageSeconds: 13 },
       },
       secondary: {
@@ -463,7 +459,7 @@ export const hunterData: readonly HunterDatum[] = [
         coolTime: { firstStageSeconds: 24 },
       },
       tertiary: {
-        name: { ja: "影襲", en: "Shadow-\nstrike" },
+        name: { ja: "影襲", en: "Shadow carpet" },
         coolTime: { firstStageSeconds: 15, secondStageSeconds: 5 },
       },
     },
