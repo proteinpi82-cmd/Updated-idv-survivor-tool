@@ -511,6 +511,25 @@ export const hunterData: readonly HunterDatum[] = [
       },
     },
   },
+  {
+    name: {
+      ja: "Cueist",
+      en: "Cueist",
+    },
+    skills: {
+      primary: {
+        name: { ja: "unknown", en: "Scan" },
+        coolTime: { firstStageSeconds: 38 },
+      },
+      secondary: {
+        name: {
+          ja: "unknown",
+          en: "cueball",
+        },
+        coolTime: { firstStageSeconds: 11, secondStageSeconds: 18 },
+      },
+    },
+  },
 ];
 
 export const getHunter = (hunterId: number) => {
