@@ -391,7 +391,7 @@ export const hunterData: readonly HunterDatum[] = [
         coolTime: { firstStageSeconds: 20 },
       },
       secondary: {
-        name: { ja: "凶兆", en: "Bad Omen" },
+        name: { ja: "凶兆", en: "Tp" },
         coolTime: { firstStageSeconds: 55 },
       },
     },
@@ -479,7 +479,7 @@ export const hunterData: readonly HunterDatum[] = [
         coolTime: { firstStageSeconds: 22 },
       },
       secondary: {
-        name: { ja: "磁力変換", en: "Magnetic\nConversion" },
+        name: { ja: "磁力変換", en: "Magnetic rock" },
         coolTime: { firstStageSeconds: 20, secondStageSeconds: 5 },
       },
       tertiary: {
