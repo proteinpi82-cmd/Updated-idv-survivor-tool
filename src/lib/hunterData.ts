@@ -65,7 +65,7 @@ export const hunterData: readonly HunterDatum[] = [
     skills: {
       primary: {
         name: { ja: "チェーン\nクロウ", en: "Chain Hook" },
-        coolTime: { firstStageSeconds: 14 },
+        coolTime: { firstStageSeconds: 13 },
       },
       secondary: {
         name: { ja: "トラバサミ", en: "Trap" },
@@ -81,7 +81,7 @@ export const hunterData: readonly HunterDatum[] = [
     skills: {
       primary: {
         name: { ja: "寒霧", en: "Freezing Fog" },
-        coolTime: { firstStageSeconds: 20 },
+        coolTime: { firstStageSeconds: 18 },
       },
     },
   },
@@ -92,8 +92,8 @@ export const hunterData: readonly HunterDatum[] = [
     },
     skills: {
       primary: {
-        name: { ja: "糸を吐く", en: "Spinning" },
-        coolTime: { firstStageSeconds: 10 },
+        name: { ja: "糸を吐く", en: "Spit" },
+        coolTime: { firstStageSeconds: 8 },
       },
     },
   },
@@ -105,7 +105,7 @@ export const hunterData: readonly HunterDatum[] = [
     skills: {
       primary: {
         name: { ja: "刹那生滅", en: "Dash Hit" },
-        coolTime: { firstStageSeconds: 8 },
+        coolTime: { firstStageSeconds: 9 },
       },
       secondary: {
         name: { ja: "アゲハ\nチャージ", en: "Butterfly\ncharge" },
@@ -120,7 +120,7 @@ export const hunterData: readonly HunterDatum[] = [
     },
     skills: {
       primary: {
-        name: { ja: "諸行無常", en: "Summon" },
+        name: { ja: "諸行無常", en: "Tp" },
         coolTime: { firstStageSeconds: 30 },
       },
       secondary: {
@@ -144,8 +144,8 @@ export const hunterData: readonly HunterDatum[] = [
         coolTime: { firstStageSeconds: 60, secondStageSeconds: 45 },
       },
       secondary: {
-        name: { ja: "痕跡記録", en: "move record" },
-        coolTime: { firstStageSeconds: 15 },
+        name: { ja: "痕跡記録", en: "Time jump" },
+        coolTime: { firstStageSeconds: 10 },
       },
     },
   },
@@ -209,7 +209,7 @@ export const hunterData: readonly HunterDatum[] = [
     skills: {
       primary: {
         name: { ja: "怨霊消滅", en: "Dispel\nSouls" },
-        coolTime: { firstStageSeconds: 15 },
+        coolTime: { firstStageSeconds: 13 },
       },
       secondary: {
         name: { ja: "怨霊の\n巡回", en: "Resentful\nSouls\nrevolving" },
@@ -229,7 +229,7 @@ export const hunterData: readonly HunterDatum[] = [
     skills: {
       primary: {
         name: { ja: "ハンタージャンプ", en: "Preying Leap" },
-        coolTime: { firstStageSeconds: 11 },
+        coolTime: { firstStageSeconds: 10 },
       },
     },
   },
@@ -349,7 +349,7 @@ export const hunterData: readonly HunterDatum[] = [
     skills: {
       primary: {
         name: { ja: "漁狩", en: "Spearfishing" },
-        coolTime: { firstStageSeconds: 19, secondStageSeconds: 9 },
+        coolTime: { firstStageSeconds: 19, secondStageSeconds: 7 },
       },
       secondary: {
         name: { ja: "驚波", en: "Surging\nTides" },
@@ -392,7 +392,7 @@ export const hunterData: readonly HunterDatum[] = [
       },
       secondary: {
         name: { ja: "凶兆", en: "Bad Omen" },
-        coolTime: { firstStageSeconds: 50 },
+        coolTime: { firstStageSeconds: 55 },
       },
     },
   },
@@ -456,11 +456,11 @@ export const hunterData: readonly HunterDatum[] = [
     skills: {
       primary: {
         name: { ja: "暗影の\n跳躍", en: "Shadow\nLeap" },
-        coolTime: { firstStageSeconds: 8 },
+        coolTime: { firstStageSeconds: 9 },
       },
       secondary: {
         name: { ja: "影の追想", en: "Shadow\nDance" },
-        coolTime: { firstStageSeconds: 20 },
+        coolTime: { firstStageSeconds: 24 },
       },
       tertiary: {
         name: { ja: "影襲", en: "Shadow-\nstrike" },
@@ -484,7 +484,7 @@ export const hunterData: readonly HunterDatum[] = [
       },
       tertiary: {
         name: { ja: "一触即発", en: "Instant\nReaction" },
-        coolTime: { firstStageSeconds: 20 },
+        coolTime: { firstStageSeconds: 16 },
       },
     },
   },
