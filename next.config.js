@@ -3,7 +3,7 @@ const nextConfig = {
   reactStrictMode: true,
   output: "export",
   basePath:
-    process.env.NODE_ENV === "production" ? "/IdentityV-SurvivalTool" : "",
+    process.env.NODE_ENV === "production" ? "/Updated-idv-survivor-tool" : "",
 };
 
 module.exports = nextConfig;
